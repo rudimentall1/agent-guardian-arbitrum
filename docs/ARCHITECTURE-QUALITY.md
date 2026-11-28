@@ -52,3 +52,9 @@ Indexes are cached outside the repository. The tool does not rewrite source file
 - JavaScript `field-leak` coverage is partial; the upstream tool documents it as limited to class-body fields.
 
 This is not a security audit. It does not assess authorization correctness, contract vulnerabilities, cryptography, dependency CVEs, secrets, or runtime behavior. It does not replace the repository's existing tests, threat-model review, dependency review, or live evidence requirements.
+
+## Initial scan baseline — 2026-11-28
+
+The completed scan is [Architecture Audit run #46113612788](https://github.com/rudimentall1/agent-guardian-arbitrum/actions/runs/46113612788). The analyzer returned exit code `1` with **1 diagnostic**, `wide-directory`: `contracts-test/` (20 entries). Solidity contracts, wallet custody, EIP-712 signature validation, and chain execution were not scanned.
+
+The JSON report and indexer stderr are available in [artifact 15250283642](https://github.com/rudimentall1/agent-guardian-arbitrum/actions/runs/46113612788/artifacts/15250283642), retained for 14 days. No application source was changed and no diagnostic was suppressed. Keep this as a dated snapshot, not as a claim about later commits.
